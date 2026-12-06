@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Metrics scope="MaquinaRefrigeranteRefatorado" type="Project" date="2026-12-06" xmlns="http://metrics.sourceforge.net/2003/Metrics-First-Flat">
+   <Metric id = "VG" description ="McCabe Cyclomatic Complexity" max ="10" hint ="use Extract-method to split the method up">
+      <Values per = "method" avg = "1,551" stddev = "0,772" max = "3">
+         <Value name="adicionarDinheiro" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="calcularTroco" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="fornecerTroco" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="indiceDoValor" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="tentarQuantidades" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="finalizarCompra" source ="Compra.java" package ="src" value ="3"/>
+         <Value name="validarProduto" source ="Compra.java" package ="src" value ="3"/>
+         <Value name="validar" source ="Compra.java" package ="src" value ="3"/>
+         <Value name="finalizarCompra" source ="TelaCliente.java" package ="src" value ="3"/>
+         <Value name="inserirDinheiro" source ="TelaCliente.java" package ="src" value ="3"/>
+         <Value name="adicionarDinheiro" source ="TelaManutencao.java" package ="src" value ="3"/>
+         <Value name="processarEstoque" source ="TelaManutencao.java" package ="src" value ="3"/>
+         <Value name="getSaldoTrocoCentavos" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="registrarVenda" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="retirarDoCaixa" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="notificarMudanca" source ="Maquina.java" package ="src" value ="2"/>
+         <Value name="adicionarEstoque" source ="Produto.java" package ="src" value ="2"/>
+         <Value name="retirarUnidade" source ="Produto.java" package ="src" value ="2"/>
+         <Value name="atualizarBotoesProdutos" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="criarPainelPagamento" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="criarPainelProdutos" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="adicionarEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="adicionarSecaoEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="atualizarRotulosEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="lerInteiro" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="rotulosDeDinheiro" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="getTotalVendasCentavos" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="valoresAceitos" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="concluir" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="montarComprovante" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="abrirJanela" source ="Main.java" package ="src" value ="1"/>
+         <Value name="main" source ="Main.java" package ="src" value ="1"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="adicionarOuvinte" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="comProdutosPadrao" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getCaixa" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getProdutos" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="formatar" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getNome" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getPrecoCentavos" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getPrecoFormatado" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getQuantidadeEstoque" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="falha" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="getMensagem" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="isSucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="sucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="atualizarBotao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="atualizarPagamento" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="cancelar" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoDinheiro" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoProduto" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="limparSelecao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="selecionarProduto" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarRelatorio" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarSecaoDinheiro" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarSecaoSaldo" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="atualizar" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="atualizarSaldo" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="mostrarRelatorio" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="pedirQuantidade" source ="TelaManutencao.java" package ="src" value ="1"/>
+      </Values>
+   </Metric>
+   <Metric id = "PAR" description ="Number of Parameters" max ="5" hint ="Move invoked method or pass an object">
+      <Values per = "method" avg = "0,754" stddev = "0,841" max = "3">
+         <Value name="calcularTroco" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="tentarQuantidades" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="3"/>
+         <Value name="adicionarDinheiro" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="finalizarCompra" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="montarComprovante" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="validar" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="2"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="2"/>
+         <Value name="atualizarBotao" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="criarBotao" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="processarEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="fornecerTroco" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="indiceDoValor" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="registrarVenda" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="retirarDoCaixa" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="concluir" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="validarProduto" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="main" source ="Main.java" package ="src" value ="1"/>
+         <Value name="adicionarOuvinte" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="formatar" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="adicionarEstoque" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="falha" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="sucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoDinheiro" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoProduto" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="inserirDinheiro" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="limparSelecao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="selecionarProduto" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarEstoque" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="lerInteiro" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="pedirQuantidade" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="getSaldoTrocoCentavos" source ="Caixa.java" package ="src" value ="0"/>
+         <Value name="getTotalVendasCentavos" source ="Caixa.java" package ="src" value ="0"/>
+         <Value name="valoresAceitos" source ="Caixa.java" package ="src" value ="0"/>
+         <Value name="abrirJanela" source ="Main.java" package ="src" value ="0"/>
+         <Value name="comProdutosPadrao" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="getCaixa" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="getProdutos" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="notificarMudanca" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+         <Value name="getNome" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="getPrecoCentavos" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="getPrecoFormatado" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="getQuantidadeEstoque" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="retirarUnidade" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="getMensagem" source ="ResultadoCompra.java" package ="src" value ="0"/>
+         <Value name="isSucesso" source ="ResultadoCompra.java" package ="src" value ="0"/>
+         <Value name="atualizarBotoesProdutos" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="atualizarPagamento" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="cancelar" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="criarPainelPagamento" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="criarPainelProdutos" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="finalizarCompra" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="adicionarDinheiro" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="adicionarRelatorio" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="adicionarSecaoDinheiro" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="adicionarSecaoEstoque" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="adicionarSecaoSaldo" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="atualizar" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="atualizarRotulosEstoque" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="atualizarSaldo" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="mostrarRelatorio" source ="TelaManutencao.java" package ="src" value ="0"/>
+         <Value name="rotulosDeDinheiro" source ="TelaManutencao.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NBD" description ="Nested Block Depth" max ="5" hint ="use Extract-method to split the method up">
+      <Values per = "method" avg = "1,406" stddev = "0,547" max = "3">
+         <Value name="indiceDoValor" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="tentarQuantidades" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="adicionarDinheiro" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="calcularTroco" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="fornecerTroco" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="getSaldoTrocoCentavos" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="registrarVenda" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="retirarDoCaixa" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="finalizarCompra" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="validarProduto" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="validar" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="notificarMudanca" source ="Maquina.java" package ="src" value ="2"/>
+         <Value name="adicionarEstoque" source ="Produto.java" package ="src" value ="2"/>
+         <Value name="retirarUnidade" source ="Produto.java" package ="src" value ="2"/>
+         <Value name="atualizarBotoesProdutos" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="criarPainelPagamento" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="criarPainelProdutos" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="finalizarCompra" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="inserirDinheiro" source ="TelaCliente.java" package ="src" value ="2"/>
+         <Value name="adicionarDinheiro" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="adicionarEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="adicionarSecaoEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="atualizarRotulosEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="lerInteiro" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="processarEstoque" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="rotulosDeDinheiro" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="getTotalVendasCentavos" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="valoresAceitos" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="concluir" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="montarComprovante" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="abrirJanela" source ="Main.java" package ="src" value ="1"/>
+         <Value name="main" source ="Main.java" package ="src" value ="1"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="adicionarOuvinte" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="comProdutosPadrao" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getCaixa" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getProdutos" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="formatar" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getNome" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getPrecoCentavos" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getPrecoFormatado" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getQuantidadeEstoque" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="falha" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="getMensagem" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="isSucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="sucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="atualizarBotao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="atualizarPagamento" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="cancelar" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoDinheiro" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoProduto" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="limparSelecao" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="selecionarProduto" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarRelatorio" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarSecaoDinheiro" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="adicionarSecaoSaldo" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="atualizar" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="atualizarSaldo" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="mostrarRelatorio" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="pedirQuantidade" source ="TelaManutencao.java" package ="src" value ="1"/>
+      </Values>
+   </Metric>
+   <Metric id = "CA" description ="Afferent Coupling">
+      <Values per = "packageFragment" avg = "0" stddev = "0" max = "0">
+         <Value name="src" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "CE" description ="Efferent Coupling">
+      <Values per = "packageFragment" avg = "0" stddev = "0" max = "0">
+         <Value name="src" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "RMI" description ="Instability">
+      <Values per = "packageFragment" avg = "1" stddev = "0" max = "1">
+         <Value name="src" package ="src" value ="1"/>
+      </Values>
+   </Metric>
+   <Metric id = "RMA" description ="Abstractness">
+      <Values per = "packageFragment" avg = "0" stddev = "0" max = "0">
+         <Value name="src" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "RMD" description ="Normalized Distance">
+      <Values per = "packageFragment" avg = "0" stddev = "0" max = "0">
+         <Value name="src" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "DIT" description ="Depth of Inheritance Tree">
+      <Values per = "type" avg = "1,889" stddev = "1,663" max = "5">
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="5"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="5"/>
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="1"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="1"/>
+      </Values>
+   </Metric>
+   <Metric id = "WMC" description ="Weighted methods per Class">
+      <Values per = "type" total = "107" avg = "11,889" stddev = "8,647" max = "25">
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="25"/>
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="23"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="22"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="12"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="9"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="7"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="5"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="2"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="2"/>
+      </Values>
+   </Metric>
+   <Metric id = "NSC" description ="Number of Children">
+      <Values per = "type" total = "0" avg = "0" stddev = "0" max = "0">
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="0"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="0"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="0"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NORM" description ="Number of Overridden Methods">
+      <Values per = "type" total = "0" avg = "0" stddev = "0" max = "0">
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="0"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="0"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="0"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "LCOM" description ="Lack of Cohesion of Methods">
+      <Values per = "type" avg = "0,446" stddev = "0,325" max = "0,775">
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="0,775"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="0,75"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="0,722"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="0,667"/>
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="0,6"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="0,5"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="0"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NOF" description ="Number of Attributes">
+      <Values per = "type" total = "24" avg = "2,667" stddev = "2,404" max = "8">
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="8"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="5"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="3"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="3"/>
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="2"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NSF" description ="Number of Static Attributes">
+      <Values per = "type" total = "6" avg = "0,667" stddev = "0,943" max = "3">
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="3"/>
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="0"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NOM" description ="Number of Methods">
+      <Values per = "type" total = "58" avg = "6,444" stddev = "4,74" max = "14">
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="14"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="14"/>
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="8"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="7"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="6"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="5"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="3"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NSM" description ="Number of Static Methods">
+      <Values per = "type" total = "11" avg = "1,222" stddev = "0,786" max = "2">
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="2"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="2"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="2"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="1"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="0"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "SIX" description ="Specialization Index">
+      <Values per = "type" avg = "0" stddev = "0" max = "0">
+         <Value name="Caixa" source ="Caixa.java" package ="src" value ="0"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="0"/>
+         <Value name="Main" source ="Main.java" package ="src" value ="0"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="0"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="0"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="0"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="0"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NOC" description ="Number of Classes">
+      <Values per = "packageFragment" total = "9" avg = "9" stddev = "0" max = "9">
+         <Value name="src" package ="src" value ="9"/>
+      </Values>
+   </Metric>
+   <Metric id = "NOI" description ="Number of Interfaces">
+      <Values per = "packageFragment" total = "0" avg = "0" stddev = "0" max = "0">
+         <Value name="src" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   <Metric id = "NOP" description ="Number of Packages">
+      <Value value="1"/>
+   </Metric>
+   <Metric id = "TLOC" description ="Total Lines of Code">
+      <Value value="528"/>
+   </Metric>
+   <Metric id = "MLOC" description ="Method Lines of Code">
+      <Values per = "method" total = "296" avg = "4,29" stddev = "3,444" max = "13">
+         <Value name="finalizarCompra" source ="TelaCliente.java" package ="src" value ="13"/>
+         <Value name="adicionarDinheiro" source ="TelaManutencao.java" package ="src" value ="13"/>
+         <Value name="processarEstoque" source ="TelaManutencao.java" package ="src" value ="12"/>
+         <Value name="tentarQuantidades" source ="Caixa.java" package ="src" value ="11"/>
+         <Value name="finalizarCompra" source ="Compra.java" package ="src" value ="11"/>
+         <Value name="inserirDinheiro" source ="TelaCliente.java" package ="src" value ="11"/>
+         <Value name="abrirJanela" source ="Main.java" package ="src" value ="10"/>
+         <Value name="criarPainelPagamento" source ="TelaCliente.java" package ="src" value ="10"/>
+         <Value name="fornecerTroco" source ="Caixa.java" package ="src" value ="9"/>
+         <Value name="validar" source ="Compra.java" package ="src" value ="8"/>
+         <Value name="comProdutosPadrao" source ="Maquina.java" package ="src" value ="8"/>
+         <Value name="TelaCliente" source ="TelaCliente.java" package ="src" value ="8"/>
+         <Value name="TelaManutencao" source ="TelaManutencao.java" package ="src" value ="8"/>
+         <Value name="adicionarSecaoEstoque" source ="TelaManutencao.java" package ="src" value ="8"/>
+         <Value name="validarProduto" source ="Compra.java" package ="src" value ="7"/>
+         <Value name="adicionarSecaoDinheiro" source ="TelaManutencao.java" package ="src" value ="7"/>
+         <Value name="adicionarDinheiro" source ="Caixa.java" package ="src" value ="6"/>
+         <Value name="indiceDoValor" source ="Caixa.java" package ="src" value ="6"/>
+         <Value name="selecionarProduto" source ="TelaCliente.java" package ="src" value ="6"/>
+         <Value name="atualizarRotulosEstoque" source ="TelaManutencao.java" package ="src" value ="6"/>
+         <Value name="rotulosDeDinheiro" source ="TelaManutencao.java" package ="src" value ="6"/>
+         <Value name="getSaldoTrocoCentavos" source ="Caixa.java" package ="src" value ="5"/>
+         <Value name="retirarUnidade" source ="Produto.java" package ="src" value ="5"/>
+         <Value name="atualizarBotao" source ="TelaCliente.java" package ="src" value ="5"/>
+         <Value name="criarBotaoProduto" source ="TelaCliente.java" package ="src" value ="5"/>
+         <Value name="criarPainelProdutos" source ="TelaCliente.java" package ="src" value ="5"/>
+         <Value name="limparSelecao" source ="TelaCliente.java" package ="src" value ="5"/>
+         <Value name="lerInteiro" source ="TelaManutencao.java" package ="src" value ="5"/>
+         <Value name="calcularTroco" source ="Caixa.java" package ="src" value ="4"/>
+         <Value name="montarComprovante" source ="Compra.java" package ="src" value ="4"/>
+         <Value name="adicionarEstoque" source ="TelaManutencao.java" package ="src" value ="4"/>
+         <Value name="registrarVenda" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="retirarDoCaixa" source ="Caixa.java" package ="src" value ="3"/>
+         <Value name="notificarMudanca" source ="Maquina.java" package ="src" value ="3"/>
+         <Value name="Produto" source ="Produto.java" package ="src" value ="3"/>
+         <Value name="adicionarEstoque" source ="Produto.java" package ="src" value ="3"/>
+         <Value name="atualizarBotoesProdutos" source ="TelaCliente.java" package ="src" value ="3"/>
+         <Value name="atualizarPagamento" source ="TelaCliente.java" package ="src" value ="3"/>
+         <Value name="criarBotao" source ="TelaCliente.java" package ="src" value ="3"/>
+         <Value name="adicionarRelatorio" source ="TelaManutencao.java" package ="src" value ="3"/>
+         <Value name="adicionarSecaoSaldo" source ="TelaManutencao.java" package ="src" value ="3"/>
+         <Value name="concluir" source ="Compra.java" package ="src" value ="2"/>
+         <Value name="Maquina" source ="Maquina.java" package ="src" value ="2"/>
+         <Value name="formatar" source ="Moeda.java" package ="src" value ="2"/>
+         <Value name="ResultadoCompra" source ="ResultadoCompra.java" package ="src" value ="2"/>
+         <Value name="atualizar" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="atualizarSaldo" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="mostrarRelatorio" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="pedirQuantidade" source ="TelaManutencao.java" package ="src" value ="2"/>
+         <Value name="getTotalVendasCentavos" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="valoresAceitos" source ="Caixa.java" package ="src" value ="1"/>
+         <Value name="Compra" source ="Compra.java" package ="src" value ="1"/>
+         <Value name="main" source ="Main.java" package ="src" value ="1"/>
+         <Value name="adicionarOuvinte" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getCaixa" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getProdutos" source ="Maquina.java" package ="src" value ="1"/>
+         <Value name="getNome" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getPrecoCentavos" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getPrecoFormatado" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="getQuantidadeEstoque" source ="Produto.java" package ="src" value ="1"/>
+         <Value name="falha" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="getMensagem" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="isSucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="sucesso" source ="ResultadoCompra.java" package ="src" value ="1"/>
+         <Value name="cancelar" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="criarBotaoDinheiro" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaCliente.java" package ="src" value ="1"/>
+         <Value name="mostrarMensagem" source ="TelaManutencao.java" package ="src" value ="1"/>
+         <Value name="Moeda" source ="Moeda.java" package ="src" value ="0"/>
+      </Values>
+   </Metric>
+   </Metrics>

@@ -8,13 +8,24 @@ O caixa de troco é separado do total das vendas.
 - 5 produtos com preços distintos
 - Classe principal: `src.Main`
 
+## Estrutura
+
+| Classe | Papel |
+|---|---|
+| `Produto`, `Caixa`, `Compra`, `ResultadoCompra`, `Moeda` | regras de negócio |
+| `Maquina` | estado compartilhado (produtos e caixa) |
+| `Main`, `TelaCliente`, `TelaManutencao` | interface gráfica |
+
+`test/` tem os testes JUnit 4. `REFATORACAO.md` explica o que foi refatorado e por quê.
+
 ## Abrir no IntelliJ
-File > Open > selecione a pasta (ou o `pom.xml`) > "Open as Project". JDK 21.
+File > Open > selecione a pasta (ou o `pom.xml`) > "Open as Project". Os testes rodam
+com o botão direito em `test` > Run.
+
+## Abrir no Eclipse (para o plugin Metrics)
+File > Import > Existing Projects into Workspace. O Eclipse mede só a pasta `src`.
 
 ## Enviar ao GitHub
-    git init
     git add .
-    git commit -m "Máquina de refrigerante - versão inicial"
-    git branch -M main
-    git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-    git push -u origin main
+    git commit -m "Versão refatorada com testes"
+    git push

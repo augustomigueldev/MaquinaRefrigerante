@@ -1,9 +1,5 @@
 package src;
 
-
-import java.text.NumberFormat;
-import java.util.Locale;
-
 public class Produto {
 
     private String nome;
@@ -31,12 +27,7 @@ public class Produto {
 
     // Retorna o preço formatado em reais
     public String getPrecoFormatado() {
-
-        NumberFormat formato =
-                NumberFormat.getCurrencyInstance(
-                        new Locale("pt", "BR"));
-
-        return formato.format(precoCentavos / 100.0);
+        return Moeda.formatar(precoCentavos);
     }
 
     // Retorna a quantidade disponível
@@ -63,4 +54,3 @@ public class Produto {
         return false;
     }
 }
-
